@@ -10,7 +10,7 @@ use std::collections::HashMap;
 use std::path::Path;
 use std::process::Command;
 
-const JAVA_VERSION: &str = "temurin-17.0.18+8";
+const JAVA_VERSION: &str = "17";
 const NDK_VERSION: &str = "27.2.12479018";
 const BUILD_TOOLS_VERSION: &str = "35.0.0";
 const PLATFORM_VERSION: &str = "android-35";

@@ -8,7 +8,7 @@ use crate::vm::build::{ProjectKind, cargo_package_name, detect_project_kind};
 
 // Matches setup.ts constants
 const NDK_VERSION: &str = "27.2.12479018";
-const JAVA_VERSION: &str = "temurin-17.0.18+8";
+const JAVA_VERSION: &str = "17";
 
 // ── Subcommand enums ──────────────────────────────────────────────────────────
 

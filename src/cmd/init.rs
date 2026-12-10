@@ -28,13 +28,12 @@ rust              = "stable"
 bun               = "latest"
 xcodegen          = {version = "latest", os = ["macos"]}
 ruby              = {version = "3.3",    os = ["macos"]}
-java              = "temurin-17.0.18+8"
+java              = "17"
 
 # utm-dev env — Android SDK paths (installed by utm-dev setup)
 [env]
 ANDROID_HOME = "{{env.HOME}}/.android-sdk"
 NDK_HOME = "{{env.HOME}}/.android-sdk/ndk/27.2.12479018"
-JAVA_HOME = "{{env.HOME}}/.local/share/mise/installs/java/temurin-17.0.18+8"
 _.path = ["{{env.HOME}}/.android-sdk/platform-tools", "{{env.HOME}}/.android-sdk/emulator", "{{env.HOME}}/.android-sdk/cmdline-tools/latest/bin"]
 "#;
 
@@ -72,7 +71,7 @@ pub fn run(android: bool) -> Result<()> {
             if android {
                 println!(r#"  xcodegen          = {{version = "latest", os = ["macos"]}}"#);
                 println!(r#"  ruby              = {{version = "3.3",    os = ["macos"]}}"#);
-                println!(r#"  java              = "temurin-17.0.18+8""#);
+                println!(r#"  java              = "17""#);
             }
             println!();
         }
@@ -80,9 +79,6 @@ pub fn run(android: bool) -> Result<()> {
             println!("  # In your [env] section:");
             println!(r#"  ANDROID_HOME = "{{{{env.HOME}}}}/.android-sdk""#);
             println!(r#"  NDK_HOME = "{{{{env.HOME}}}}/.android-sdk/ndk/27.2.12479018""#);
-            println!(
-                r#"  JAVA_HOME = "{{{{env.HOME}}}}/.local/share/mise/installs/java/temurin-17.0.18+8""#
-            );
             println!(
                 r#"  _.path = ["{{{{env.HOME}}}}/.android-sdk/platform-tools", "{{{{env.HOME}}}}/.android-sdk/emulator", "{{{{env.HOME}}}}/.android-sdk/cmdline-tools/latest/bin"]"#
             );
