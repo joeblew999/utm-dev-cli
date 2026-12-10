@@ -1,19 +1,16 @@
 # utm-dev-cli — Rust binary for orchestrating UTM VMs (cross-platform Tauri builds).
 #
-# Adopts joeblew999/.github mise-tasks v0.10.0 (full nu library) — gets
 # rust:build / rust:test / rust:wasm-pack / secrets:* / fnox:init for free.
 # Local tasks add only what's specific to this binary (run, install).
+
 
 [settings]
 # rust-toolchain.toml is the Rust pin; this makes `mise install` honour it.
 idiomatic_version_file_enable_tools = ["rust"]
 
-[task_config]
-includes = ["git::https://github.com/joeblew999/.github.git//mise-tasks?ref=v0.20.0"]
-
 [tools]
-"github:nushell/nushell" = "0.112.2"  # required by .github v0.10.0+ (all shared mise-tasks are nu)
-"github:jdx/fnox"        = "1.23.1"   # for secrets:* + bw:* shared tasks
+"github:nushell/nushell" = "latest"  # required by .github v0.10.0+ (all shared mise-tasks are nu)
+"fnox" = "latest"   # for secrets:* + bw:* shared tasks
 "aqua:cli/cli"           = "2.101.0"      # gh CLI; needed by secrets:sync-github
 "aqua:jqlang/jq"         = "1.8.2"      # used by some shared bash steps
 "cargo:usage-cli"        = "3.6.0"      # tab-completion for #USAGE-spec tasks
